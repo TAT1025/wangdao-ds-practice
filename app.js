@@ -560,7 +560,7 @@
     showDialog(
       '学习数据',
       `<div class="dialogBody"><h3>进度保存在当前浏览器</h3>
- <p>答案、草稿、收藏和复习记录仅保存在本机。更换浏览器、移动文件夹或清理浏览数据前，请导出备份。</p>
+ <p>答案、草稿、收藏和复习记录保存在当前浏览器。在线版和离线版各自保存进度。切换版本、更换设备或清理浏览数据前，请先导出备份。</p>
  <div class="actions">${btn('download', icon('download', 17) + '导出备份', 'primary')}${btn('restore', icon('upload', 17) + '导入备份', 'secondary')}</div></div>`,
     );
   }
